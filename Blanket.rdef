@@ -1,0 +1,68 @@
+// Blanket resources. The fourteen Ogg Vorbis files are embedded so the app
+// doesn't depend on an installed data directory or on the AppImage mount path.
+
+resource app_signature "application/x-vnd.idumych.Blanket";
+
+resource app_version {
+	major  = 0,
+	middle = 8,
+	minor  = 0,
+
+	variety = B_APPV_FINAL,
+	internal = 1,
+
+	short_info = "Blanket",
+	long_info = "Blanket 0.8.0 — ambient sounds"
+};
+
+resource(1000, "app_description") #'CSTR' "Listen to ambient sounds.";
+
+resource vector_icon {
+	$"6E6369660401182E4CFF02000202000000BD60003D60000000004A00004A0000"
+	$"003584E4FFFF26354CFF01FFFFFFBE01FFFFFF5A080A1C5224C7F4B4BB57B521"
+	$"C9BDB5C3CA5F29CAC5B78C5C2E5C52CAC5C7F4CA5F57C9BDC9BD57CA5FC7F4CA"
+	$"C5525C2E5CB78CCAC529CA5FB5C3C9BDB52157B4BBC7F42452242EB4BBB78CB5"
+	$"2129B5C3B5C329B521B78CB4BB2E240A1C5225C7DAB51EC8B7B579C975B60BCA"
+	$"07B6C9CA62B7A65B2E5B52CA62C7DACA07C8B7C975C975C8B7CA07C7DACA6252"
+	$"5B2E5BB7A6CA62B6C9CA07B60BC975B579C8B7B51EC7DA2552252EB51EB7A6B5"
+	$"79B6C9B60BB60BB6C9B579B7A6B51E2E250A0CC91D26C989B59159B5FD59B5FD"
+	$"C989B669C91D29B66329B5F7B66927B5FD27B5FDB5F7B591B663260A042D3A32"
+	$"3A32462D460A0435333A333A4D354D0A043D2D432D43533D530A0446374B374B"
+	$"4946490A044E3D533D53434E43080A000100000A010101000A030102000A0201"
+	$"03000A020104000A020105000A020106000A02010700"
+};
+
+// IDs match blanket::kFirstSoundResource in src/core/Model.h.
+resource(100, "rain")         #'OGG ' import "data/resources/sounds/rain.ogg";
+resource(101, "storm")        #'OGG ' import "data/resources/sounds/storm.ogg";
+resource(102, "wind")         #'OGG ' import "data/resources/sounds/wind.ogg";
+resource(103, "waves")        #'OGG ' import "data/resources/sounds/waves.ogg";
+resource(104, "stream")       #'OGG ' import "data/resources/sounds/stream.ogg";
+resource(105, "birds")        #'OGG ' import "data/resources/sounds/birds.ogg";
+resource(106, "summer-night") #'OGG ' import "data/resources/sounds/summer-night.ogg";
+resource(107, "train")        #'OGG ' import "data/resources/sounds/train.ogg";
+resource(108, "boat")         #'OGG ' import "data/resources/sounds/boat.ogg";
+resource(109, "city")         #'OGG ' import "data/resources/sounds/city.ogg";
+resource(110, "coffee-shop")  #'OGG ' import "data/resources/sounds/coffee-shop.ogg";
+resource(111, "fireplace")    #'OGG ' import "data/resources/sounds/fireplace.ogg";
+resource(112, "pink-noise")   #'OGG ' import "data/resources/sounds/pink-noise.ogg";
+resource(113, "white-noise")  #'OGG ' import "data/resources/sounds/white-noise.ogg";
+
+// Sound tile icons, rasterized from the scalable SVGs beside them. IDs match
+// src/ui/SoundTile.cpp; 214 is the generic wave and 215 the Add tile.
+resource(200, "rain-icon")         #'PNG ' import "data/resources/icons/64x64/emblems/blanket-rain-symbolic.png";
+resource(201, "storm-icon")        #'PNG ' import "data/resources/icons/64x64/emblems/blanket-storm-symbolic.png";
+resource(202, "wind-icon")         #'PNG ' import "data/resources/icons/64x64/emblems/blanket-wind-symbolic.png";
+resource(203, "waves-icon")        #'PNG ' import "data/resources/icons/64x64/emblems/blanket-waves-symbolic.png";
+resource(204, "stream-icon")       #'PNG ' import "data/resources/icons/64x64/emblems/blanket-stream-symbolic.png";
+resource(205, "birds-icon")        #'PNG ' import "data/resources/icons/64x64/emblems/blanket-birds-symbolic.png";
+resource(206, "summer-night-icon") #'PNG ' import "data/resources/icons/64x64/emblems/blanket-summer-night-symbolic.png";
+resource(207, "train-icon")        #'PNG ' import "data/resources/icons/64x64/emblems/blanket-train-symbolic.png";
+resource(208, "boat-icon")         #'PNG ' import "data/resources/icons/64x64/emblems/blanket-boat-symbolic.png";
+resource(209, "city-icon")         #'PNG ' import "data/resources/icons/64x64/emblems/blanket-city-symbolic.png";
+resource(210, "coffee-shop-icon")  #'PNG ' import "data/resources/icons/64x64/emblems/blanket-coffee-shop-symbolic.png";
+resource(211, "fireplace-icon")    #'PNG ' import "data/resources/icons/64x64/emblems/blanket-fireplace-symbolic.png";
+resource(212, "pink-noise-icon")   #'PNG ' import "data/resources/icons/64x64/emblems/blanket-pink-noise-symbolic.png";
+resource(213, "white-noise-icon")  #'PNG ' import "data/resources/icons/64x64/emblems/blanket-white-noise-symbolic.png";
+resource(214, "sound-wave-icon")   #'PNG ' import "data/resources/icons/64x64/emblems/blanket-sound-wave-symbolic.png";
+resource(215, "add-icon")          #'PNG ' import "data/resources/icons/64x64/emblems/blanket-add-symbolic.png";

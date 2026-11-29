@@ -24,6 +24,25 @@ Improve focus and increase your productivity by listening to different sounds. B
 
 <a href="https://flathub.org/apps/details/com.rafaelmardojai.Blanket"><img width="200" alt="Download on Flathub" src="https://flathub.org/api/badge?svg&locale=en"/></a>
 
+### Hokku/Cosmoe (Linux)
+
+The `hokku` branch of this repository is a native Be/Haiku API port for Linux
+through [Hokku/Cosmoe](https://github.com/idumych/hokku). It ships an x86_64
+AppImage, built in CI on Ubuntu 24.04 and smoke-tested on X11 and Wayland.
+There is no GTK, libadwaita or GStreamer runtime dependency. Aarch64 is out of
+scope for this port.
+
+![Blanket on Linux](docs/screenshots/blanket-linux.png)
+
+See [PORT-HOKKU.md](PORT-HOKKU.md) for the port scope, build instructions and
+deliberately unported features, and [PORTING_NOTES.md](PORTING_NOTES.md) for the
+engineering record. To build locally against a staged Hokku:
+
+```sh
+make COSMOE_ROOT=/path/to/hokku-stage/usr
+make test
+```
+
 ### Third Party Packages 
 
 | Distribution | Package | Maintainer |

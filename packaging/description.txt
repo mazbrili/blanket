@@ -1,0 +1,15 @@
+Blanket is an ambient sound mixer. This is a native Be/Haiku API port for
+Linux with Hokku/Cosmoe.
+
+It plays the fourteen bundled Ogg Vorbis sounds and noise generators in any
+combination, with independent volume sliders, a master volume and play/pause.
+
+Sounds can be toggled by clicking their tile, or mixed at any level with the
+slider that appears when the tile is active. Right-click a tile for reset,
+rename and removal. Presets can be saved from the Presets menu, and settings
+are stored under the user settings directory so they survive a restart.
+
+Custom Ogg Vorbis files can be added with Add sound… (Ctrl+O).
+
+Not ported: MPRIS/D-Bus media control and the desktop portal integration of
+the original GNOME app.
